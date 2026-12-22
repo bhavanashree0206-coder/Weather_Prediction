@@ -1,0 +1,111 @@
+{
+  "dataset_name": "TNweather_1.8M.csv",
+  "full_dataset_rows": 1888422,
+  "time_min": "2020-01-01 00:00:00",
+  "time_max": "2025-09-03 05:00:00",
+  "areas": [
+    "Ariyalur",
+    "Chengalpattu",
+    "Chennai",
+    "Coimbatore",
+    "Cuddalore",
+    "Dharmapuri",
+    "Dindigul",
+    "Erode",
+    "Kallakurichi",
+    "Kanchipuram",
+    "Kanyakumari",
+    "Karur",
+    "Krishnagiri",
+    "Madurai",
+    "Mayiladuthurai",
+    "Nagapattinam",
+    "Namakkal",
+    "Nilgiris",
+    "Perambalur",
+    "Pudukkottai",
+    "Ramanathapuram",
+    "Ranipet",
+    "Salem",
+    "Sivaganga",
+    "Tenkasi",
+    "Thanjavur",
+    "Theni",
+    "Thoothukudi",
+    "Tiruchirappalli",
+    "Tirunelveli",
+    "Tirupathur",
+    "Tiruppur",
+    "Tiruvallur",
+    "Tiruvannamalai",
+    "Tiruvarur",
+    "Vellore",
+    "Viluppuram",
+    "Virudhunagar"
+  ],
+  "wind_directions": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SW",
+    "W",
+    "NW"
+  ],
+  "numeric_defaults": {
+    "month": {
+      "min": 1.0,
+      "max": 12.0,
+      "median": 6.0
+    },
+    "hour": {
+      "min": 0.0,
+      "max": 23.0,
+      "median": 11.0
+    },
+    "relative_humidity_2m": {
+      "min": 10.0,
+      "max": 100.0,
+      "median": 73.0
+    },
+    "surface_pressure": {
+      "min": 774.8,
+      "max": 1017.6,
+      "median": 995.8
+    },
+    "wind_speed_10m": {
+      "min": 0.0,
+      "max": 48.5,
+      "median": 9.3
+    },
+    "cloud_cover": {
+      "min": 0.0,
+      "max": 100.0,
+      "median": 92.0
+    },
+    "rain": {
+      "min": 0.0,
+      "max": 53.1,
+      "median": 0.0
+    }
+  },
+  "cat_features": [
+    "city",
+    "wind_direction"
+  ],
+  "num_features": [
+    "month",
+    "hour",
+    "relative_humidity_2m",
+    "surface_pressure",
+    "wind_speed_10m",
+    "cloud_cover",
+    "rain"
+  ],
+  "rain_model_available": true,
+  "rain_note": "Binary Keras classifier predicting 'rain_tomorrow' (whether rain occurs the next day) from district, month, hour, wind direction, humidity, pressure, wind speed, cloud cover, and current hourly rainfall.",
+  "num_rows": 100000,
+  "train_rows": 80000,
+  "test_rows": 20000
+}
